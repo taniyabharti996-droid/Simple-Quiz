@@ -1,0 +1,209 @@
+body{
+    font-family: Arial, sans-serif;
+
+    /* Gradient Background Like Image */
+    background: linear-gradient(
+        135deg,
+        #f6b6ff,
+        #b87cff,
+        #5a2dff,
+        #2d00ff
+    );
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* JAVA QUIZ Heading */
+
+.main-heading{
+    color: white;
+    font-size: 55px;
+    font-weight: bold;
+
+    margin-bottom: 30px;
+
+    letter-spacing: 4px;
+
+    text-shadow: HOT PINK;
+text-decoration: underline;
+text-underline-offset: 10px;
+}
+
+/* Name Box */
+
+.name-box{
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(10px);
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    width: 380px;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.name-box h2{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Input Box */
+
+.name-box input{
+    width: 90%;
+
+    padding: 14px;
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 16px;
+}
+
+/* Start Button */
+
+.name-box button{
+    padding: 14px 25px;
+
+    background: linear-gradient(
+        90deg,
+        #ff4ecb,
+        #ff1493
+    );
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.name-box button:hover{
+    transform: scale(1.05);
+
+    background: linear-gradient(
+        90deg,
+        #ff1493,
+        #ff4ecb
+    );
+}
+
+/* Quiz Box */
+
+.quiz-box{
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(10px);
+
+    width: 430px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+#question{
+    margin-bottom: 25px;
+
+    font-size: 26px;
+
+    color: white;
+}
+
+/* Option Buttons */
+
+.btn{
+    width: 100%;
+
+    padding: 14px;
+
+    margin: 12px 0;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: WHITE;
+
+    color: BLACK;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: rgba(255,255,255,0.35);
+
+    transform: scale(1.02);
+}
+
+/* Next Button */
+
+#next-btn{
+    margin-top: 20px;
+
+    padding: 12px 24px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: background: linear-gradient(
+    90deg,
+    #ff4ecb,
+    #ff1493
+);
+
+    color:BLACK;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    display: none;
+
+    transition: 0.3s;
+}
+
+#next-btn:hover{
+    background: #333;
+}
